@@ -1,0 +1,114 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: radial-gradient(ellipse at center, #1a1a2e 0%, #0d0d14 70%);
+  color: #f8f8f2;
+}
+
+.shell {
+  position: relative;
+  padding: 1rem 1rem 1.5rem;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto 0.75rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.hud-item {
+  flex: 1;
+}
+
+.hud-item:first-child {
+  text-align: left;
+}
+
+.hud-item:last-child {
+  text-align: right;
+}
+
+.title {
+  text-align: center;
+  font-weight: 700;
+  color: #ffe066;
+  text-shadow: 0 0 12px rgba(255, 224, 102, 0.45);
+}
+
+#game {
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 4px #16213e,
+    0 12px 40px rgba(0, 0, 0, 0.55);
+  background: #0f0f1a;
+}
+
+.hint {
+  text-align: center;
+  margin: 0.75rem 0 0;
+  font-size: 0.8rem;
+  opacity: 0.65;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: rgba(10, 10, 20, 0.82);
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay-text {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #ffe066;
+  text-align: center;
+  max-width: 18rem;
+  line-height: 1.4;
+}
+
+.btn {
+  cursor: pointer;
+  border: none;
+  padding: 0.55rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 999px;
+  color: #0d0d14;
+  background: linear-gradient(180deg, #ffe066, #f5c400);
+  box-shadow: 0 4px 14px rgba(255, 224, 102, 0.35);
+}
+
+.btn:hover {
+  filter: brightness(1.05);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}

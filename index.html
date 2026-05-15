@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pac-Man</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hud">
+      <div class="hud-item">Score <span id="score">0</span></div>
+      <div class="hud-item title">Pac-Man</div>
+      <div class="hud-item">Lives <span id="lives">3</span></div>
+    </header>
+    <canvas id="game" width="600" height="600" aria-label="Pac-Man game canvas"></canvas>
+    <p class="hint">Arrow keys to move · Eat all dots to win</p>
+    <div id="overlay" class="overlay hidden" role="dialog" aria-live="polite">
+      <p id="overlay-text" class="overlay-text"></p>
+      <button type="button" id="restart" class="btn">Play again</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
